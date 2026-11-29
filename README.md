@@ -164,3 +164,4 @@ The agent-facing usage guide is in [`SKILL.md`](SKILL.md).
 ## License
 
 MIT. See [LICENSE](LICENSE).
+[![M8ven Verified](https://m8ven.ai/badge/mcp/atharvasiddhawar-sqlite-guard-mcp-2iujgu?variant=verified&v=3ca883190026b75dafe68ff1fab8fb7a)](https://m8ven.ai/mcp/atharvasiddhawar-sqlite-guard-mcp-2iujgu?s=readme)
